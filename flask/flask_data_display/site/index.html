@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4f0">
+  <meta name="description" content="A clean, searchable dashboard for a small people dataset.">
+  <title>People Directory | Data Studio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="People Directory home">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span>people<span class="brand-light">.index</span></span>
+      </a>
+      <span class="topbar-note"><span class="status-dot"></span> Your data, at a glance</span>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="eyebrow">DATA STUDIO <span>·</span> PEOPLE DIRECTORY</p>
+          <h1 id="page-title">A little more<br><span>human.</span></h1>
+          <p class="intro-text">A simple, thoughtful view of the people in your dataset. Search, explore, and take your data with you.</p>
+        </div>
+        <div class="intro-art" aria-hidden="true">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-sun"></div>
+          <div class="art-label">PEOPLE<br>ARE THE<br>BIG PICTURE</div>
+          <span class="art-spark spark-one">✳</span>
+          <span class="art-spark spark-two">✳</span>
+        </div>
+      </section>
+
+      <section class="metrics" aria-label="Dataset summary">
+        <article class="metric-card metric-primary">
+          <div class="metric-heading"><span class="metric-icon">◎</span> PEOPLE</div>
+          <p class="metric-value" id="people-count">0</p>
+          <p class="metric-caption">individuals in this dataset</p>
+        </article>
+        <article class="metric-card">
+          <div class="metric-heading"><span class="metric-icon">⌖</span> CITIES</div>
+          <p class="metric-value" id="city-count">0</p>
+          <p class="metric-caption">places represented</p>
+        </article>
+        <article class="metric-card">
+          <div class="metric-heading"><span class="metric-icon">↗</span> AVERAGE AGE</div>
+          <p class="metric-value"><span id="average-age">0</span><span class="metric-unit"> yrs</span></p>
+          <p class="metric-caption">across all listed people</p>
+        </article>
+      </section>
+
+      <section class="directory" aria-labelledby="directory-title">
+        <div class="directory-heading">
+          <div>
+            <p class="eyebrow">THE DIRECTORY</p>
+            <h2 id="directory-title">Meet the people</h2>
+          </div>
+          <a class="download-button" href="data.csv" download>
+            <span aria-hidden="true">↓</span> Download CSV
+          </a>
+        </div>
+
+        <div class="toolbar">
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <span class="visually-hidden">Search by name, age, or city</span>
+            <input id="search-input" type="search" placeholder="Search people or cities..." autocomplete="off">
+            <kbd>Ctrl K</kbd>
+          </label>
+          <label class="filter-box">
+            <span class="visually-hidden">Filter by city</span>
+            <select id="city-filter">
+              <option value="">All cities</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col"><button class="sort-button" data-sort="name">NAME <span aria-hidden="true">↕</span></button></th>
+                <th scope="col"><button class="sort-button" data-sort="age">AGE <span aria-hidden="true">↕</span></button></th>
+                <th scope="col"><button class="sort-button" data-sort="city">CITY <span aria-hidden="true">↕</span></button></th>
+                <th scope="col"><span class="visually-hidden">Profile initials</span></th>
+              </tr>
+            </thead>
+            <tbody id="people-table"></tbody>
+          </table>
+          <div class="empty-state" id="empty-state" hidden>
+            <span aria-hidden="true">⌕</span>
+            <p>No people found</p>
+            <small>Try another name or choose a different city.</small>
+          </div>
+        </div>
+        <footer class="table-footer">
+          <span id="results-count">Showing 0 people</span>
+          <span>Made for people, not spreadsheets <span class="footer-star">✳</span></span>
+        </footer>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>PEOPLE.INDEX <span class="footer-star">✳</span></span>
+      <span>A little data. A lot of people.</span>
+    </footer>
+  </div>
+</body>
+</html>

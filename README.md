@@ -1,17 +1,17 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:171126,50:352052,100:7956A8&text=GENAI%20LAB&fontColor=F3E9FF&fontSize=55&fontAlignY=45&desc=Learning%20Python%20%7C%20Exploring%20Data%20%7C%20Experimenting%20with%20AI&descAlignY=68&descSize=14&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:171126,50:352052,100:7956A8&text=GENAI%20LAB&fontColor=F3E9FF&fontSize=55&fontAlignY=45&desc=Python%20%7C%20Data%20%7C%20Flask%20%7C%20Generative%20AI%20%7C%20Creative%20Design&descAlignY=68&descSize=14&animation=fadeIn" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=C9A7FF&center=true&vCenter=true&width=600&lines=From+Python+Fundamentals+to+Generative+AI;Exploring+Data+with+Pandas+%26+NumPy;Building+with+Flask;Experimenting+with+Local+LLMs" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=C9A7FF&center=true&vCenter=true&width=650&lines=Learning+Python+by+building;Exploring+data+and+web+development;Experimenting+with+local+LLMs;Turning+ideas+into+small+projects" />
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Python-Learning-9D7CD8?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Generative%20AI-Experiments-BB9AF7?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Ollama-Local%20LLMs-7654A5?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Status-Learning%20%26%20Practice-352052?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Flask-Web%20Development-BB9AF7?style=for-the-badge&logo=flask&logoColor=white" />
+<img src="https://img.shields.io/badge/Generative%20AI-Experiments-7654A5?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Canva-Creative%20Design-352052?style=for-the-badge&logo=canva&logoColor=white" />
 
 </div>
 
@@ -19,21 +19,22 @@
 
 ## ✦ About This Repository
 
-Welcome to **GenAI-tt** — a collection of programming exercises, practical experiments, data-analysis activities, and beginner-friendly Generative AI explorations.
+**GenAI-tt (GenAI Lab)** is a personal learning workspace containing Python practice, data-analysis exercises, Flask applications, local Generative AI experiments, and creative design assignments.
 
-This repository documents a learning journey across different areas of Python development, starting with programming fundamentals and gradually exploring data handling, visualization, web development, and locally running AI models.
+The repository has grown through hands-on practice: from Python fundamentals and working with datasets to building browser-based applications, experimenting with locally hosted language models, and documenting AI-assisted design work.
 
-Rather than being one standalone application, this repository brings together smaller exercises and experiments developed while learning and practising different technologies.
+It is a collection of learning activities and small projects rather than one single application.
 
-### ✨ What You'll Find Here
+## 🧭 What's Inside
 
-- Python programming fundamentals and assignments.
-- Data manipulation and exploration using Pandas.
-- Numerical computing with NumPy.
-- Data visualization using Matplotlib.
-- Basic web applications using Flask.
-- Experiments with locally running Large Language Models.
-- Beginner-friendly Generative AI applications using Ollama.
+| Area | What you'll find |
+|---|---|
+| Python Fundamentals | Beginner exercises, assignments, input/output, conditions, loops and problem-solving |
+| Data Analysis | CSV handling and introductory Pandas, NumPy and Matplotlib practice |
+| Flask | A small web application that displays CSV data |
+| Generative AI | Command-line experiments using Ollama and locally hosted language models |
+| StoryForge AI | A Flask-based web app that generates short stories through the local Ollama API |
+| Canva Design Assignments | Ten graphic-design outputs, assignment documentation and Gemini prompt-file placeholders |
 
 ---
 
@@ -43,13 +44,28 @@ Rather than being one standalone application, this repository brings together sm
 GenAI-tt/
 │
 ├── ai/
-│   ├── 1.py
-│   ├── 2.py
-│   ├── 3.py
-│   ├── 4.py
+│   ├── 1/
+│   │   └── 1.py
+│   ├── 1.py ... 11.py
 │   ├── requirements.txt
-│   ├── LLM_Simple_Explanation_and_Beginner_Examples.docx
-│   └── Ollama_Introduction_to_Local_Generative_AI.docx
+│   └── learning documents (.docx)
+│
+├── canva assignment/
+│   ├── README.md
+│   ├── designs/
+│   │   ├── birthday-poster.png
+│   │   ├── save-environment.png
+│   │   ├── visiting-card1.png
+│   │   ├── visiting-card2.png
+│   │   ├── college-invitation.png
+│   │   ├── instagram-post.png
+│   │   ├── restaurant-menu.png
+│   │   ├── certificate.png
+│   │   ├── ppt-cover'.png
+│   │   ├── product-advertisement.png
+│   │   └── weekly-timetable.png
+│   └── gemini-prompts/
+│       └── 01–10 assignment prompt files
 │
 ├── flask/
 │   └── flask_data_display/
@@ -61,250 +77,272 @@ GenAI-tt/
 │           ├── index.html
 │           ├── styles.css
 │           ├── app.js
-│           └── data.csv
+│           ├── data.csv
+│           └── README.md
+│
+├── storyforge-ai/
+│   ├── app.py
+│   ├── ollama_service.py
+│   ├── requirements.txt
+│   ├── README.md
+│   ├── templates/
+│   ├── static/
+│   └── tests/
 │
 ├── assignment1.py
 ├── day01.py
 ├── day02.py
 ├── data.csv
-└── requirements.txt (to be added)
+└── README.md
 ```
+
+The virtual environment and editor configuration are local development artifacts and are not part of the intended source-code structure.
 
 ---
 
 ## 🐍 01. Python Programming
 
-The initial exercises focus on understanding Python syntax and developing programming fundamentals.
+The root-level Python files and exercises in `ai/` document practice with Python syntax and basic programming concepts.
 
-### Topics Covered
+### Topics explored
 
-- Variables and data types.
-- User input and output.
-- Type conversion.
-- Arithmetic operations.
+- Variables, data types and type conversion.
+- Input and output.
+- Arithmetic and basic mathematical operations.
 - Conditional statements.
 - Loops and nested loops.
 - Pattern printing.
-- Lists and basic calculations.
-- Finding greatest and smallest values.
-- Number swapping.
-- Basic mathematical programs.
+- Lists and simple calculations.
+- Introductory problem-solving exercises.
 
-**Files:**
-- `day01.py`
-- `assignment1.py`
+**Related files:** `assignment1.py`, `day01.py`, `day02.py`, and scripts in `ai/`.
 
 ---
 
 ## 📊 02. Data Analysis & Numerical Computing
 
-Exploring how Python can be used to read, manipulate, understand, and visualize structured data.
-
-### Libraries
+Introductory exercises explore how Python can be used to read, inspect, manipulate and visualize structured data.
 
 | Library | Purpose |
 |---|---|
-| Pandas | Data manipulation and analysis |
-| NumPy | Numerical computing and arrays |
-| Matplotlib | Data visualization |
+| Pandas | Reading and analysing tabular data |
+| NumPy | Numerical operations and arrays |
+| Matplotlib | Creating basic data visualizations |
 
-### Concepts Practised
+### Concepts practised
 
-**Pandas**
-- Reading CSV files.
-- Exploring DataFrames.
-- Selecting columns.
-- Filtering records.
-- Sorting datasets.
-- Identifying missing values.
-- Generating descriptive statistics.
+- Reading CSV files and exploring DataFrames.
+- Selecting, filtering and sorting data.
+- Checking missing values and descriptive statistics.
+- Creating, indexing, slicing and reshaping NumPy arrays.
+- Basic plots such as line charts, bar charts and histograms.
 
-**NumPy**
-- Creating arrays.
-- Array indexing and slicing.
-- Iterating through arrays.
-- Concatenating arrays.
-- Splitting arrays.
-- Reshaping arrays.
-- Finding elements using conditions.
-
-**Matplotlib**
-- Line plots.
-- Bar charts.
-- Histograms.
-- Visualizing numerical distributions.
-
-**Files:**
-- `assignment1.py`
-- `day02.py`
-- `data.csv`
+**Related files:** `assignment1.py`, `day02.py`, and `data.csv`.
 
 ---
 
 ## 🌐 03. Flask — Dataset Display
 
-A small Flask application that reads a CSV dataset using Pandas and displays its contents through an HTML page.
-
-### How It Works
-
-1. Flask handles the incoming browser request.
-2. Pandas reads the CSV dataset.
-3. The DataFrame is converted into an HTML table.
-4. Flask renders the table using a Jinja template.
-
-### Technologies
-
-`Python` `Flask` `Pandas` `HTML` `Bootstrap`
-
 **Location:** `flask/flask_data_display/`
 
-### Run the Application
+A small Flask application that reads a CSV file with Pandas and renders the records as an HTML table using a Jinja template.
 
-Navigate to the Flask project:
+### Run locally
+
+From the repository root:
 
 ```bash
 cd flask/flask_data_display
-```
-
-Install the required packages:
-
-```bash
-pip install flask pandas
-```
-
-Start the application:
-
-```bash
+python -m pip install flask pandas
 python app.py
 ```
 
-Open the local development address displayed by Flask in your browser.
+Open the local address printed by Flask in your browser.
 
-### Additional Interface Experiment
+### Static People Directory
 
-The `site/` directory contains a separate static **People Directory** interface built using:
-
-- HTML
-- CSS
-- JavaScript
-
-Its features include:
+The `site/` folder contains a separate browser-based interface built with HTML, CSS and JavaScript. It includes:
 
 - Dataset summary cards.
-- Search functionality.
-- City-based filtering.
+- Search and city filtering.
 - Column sorting.
 - CSV download.
 
-Open `site/index.html` in a browser to explore the static interface.
+Open `flask/flask_data_display/site/index.html` in a browser to try the static version. See its own README for GitHub Pages publishing instructions.
 
 ---
 
-## 🤖 04. Generative AI Experiments
+## 🤖 04. Generative AI Experiments with Ollama
 
-This section explores beginner-friendly applications of Large Language Models using **Ollama**.
+**Location:** `ai/`
 
-The experiments use locally running models to generate responses based on user-provided prompts.
+This folder contains small command-line experiments that send prompts to locally running language models through the Ollama Python library.
 
 ### Experiments
 
-| File | Experiment | Description |
-|---|---|---|
-| `1.py` | AI Story Generator | Generates a short story from a character, location and theme |
-| `2.py` | AI Question Answering | Accepts a question and generates an AI response |
-| `3.py` | AI Email Generator | Creates a professional email from a given purpose |
-| `4.py` | AI Quiz Generator | Generates five multiple-choice questions on a selected topic |
+| File | Experiment |
+|---|---|
+| `1.py` | AI story generation using a local Ollama model |
+| `2.py` | Question answering |
+| `3.py` | Email generation |
+| `4.py` | Multiple-choice quiz generation |
+| `5.py` | Language translation |
+| `6.py` | Python code generation |
+| `7.py` | Interactive terminal chatbot |
+| `8.py` | Product description generation |
+| `9.py` | Resume summary generation |
+| `10.py` | Social media post generation |
+| `11.py` | Comparing responses from two local models |
 
-### Technologies
+The additional `ai/1/1.py` script is another story-generation experiment with local Ollama availability checks.
 
-- Python
-- Ollama
-- Local Large Language Models
-- Prompt Engineering
-- JSON-based model communication
+### Requirements
 
-### Getting Started
+- Python.
+- [Ollama](https://ollama.com/) installed and running locally.
+- The Ollama model used by the script installed on your machine.
+- The Python package listed in `ai/requirements.txt`.
 
-Install [Ollama](https://ollama.com/) and make sure its local service is running.
+### Set up and run
 
-Download the model used by the experiments:
+From the repository root:
+
+```bash
+ollama pull llama3.2
+python -m pip install -r ai/requirements.txt
+python ai/2.py
+```
+
+Run another experiment by replacing `2.py` with the desired script name.
+
+**Note:** These scripts use a locally running Ollama service. Model availability and resource requirements depend on the model selected. Some experiments may use a different model, such as `qwen2.5:3b`.
+
+The `ai/` folder also contains two introductory Word documents about Large Language Models and Ollama.
+
+---
+
+## ✍️ 05. StoryForge AI — Local Story Generator
+
+**Location:** `storyforge-ai/`
+
+StoryForge AI is a browser-based short-story generator built with Flask and Ollama. Users provide a character, location and theme, choose an installed local model, and generate a story.
+
+### Highlights
+
+- Flask-powered web interface.
+- Local model discovery through the Ollama API.
+- Ollama server availability checks.
+- Story generation with input validation.
+- Copying and downloading generated stories.
+- Automated tests using Flask's test client and mocked Ollama responses.
+
+### Run locally
+
+Install Ollama and download a model:
 
 ```bash
 ollama pull llama3.2
 ```
 
-Install the Python package:
+Then, from the project folder:
 
 ```bash
-pip install -r ai/requirements.txt
+cd storyforge-ai
+python -m venv .venv
 ```
 
-Run an experiment from the repository root:
+Activate the environment on Windows:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+Install dependencies and start the app:
 
 ```bash
-python ai/2.py
+python -m pip install -r requirements.txt
+python app.py
 ```
 
-Other experiments:
+Open [http://127.0.0.1:5000](http://127.0.0.1:5000).
+
+### Run tests
 
 ```bash
-python ai/1.py
-python ai/3.py
-python ai/4.py
+python -m unittest discover -s tests -v
 ```
 
-**Note:** These experiments require Ollama and the selected model to be available locally. The first experiment also includes its own local-service availability checks.
+See [storyforge-ai/README.md](storyforge-ai/README.md) for the detailed setup guide.
 
 ---
 
-## 🧠 Concepts I'm Exploring
+## 🎨 06. Canva Design Assignments
 
-This repository provides a foundation for exploring:
+**Location:** `canva assignment/`
 
-- Python programming and problem-solving.
-- Data analysis and data visualization.
-- Working with structured datasets.
-- Web application development.
-- Large Language Models (LLMs).
-- Prompt engineering.
-- Running AI models locally.
-- Building small AI-powered utilities.
+A set of ten graphic-design assignments created in Canva. The exported designs are stored in `designs/`, with a separate folder for the corresponding Gemini prompt documents.
+
+| No. | Assignment | Design file |
+|---|---|---|
+| 01 | Birthday Poster | `birthday-poster.png` |
+| 02 | Save Environment Poster | `save-environment.png` |
+| 03 | Personal Visiting Card | `visiting-card1.png`, `visiting-card2.png` |
+| 04 | College Event Invitation | `college-invitation.png` |
+| 05 | Instagram Social Media Post | `instagram-post.png` |
+| 06 | Restaurant Menu | `restaurant-menu.png` |
+| 07 | Certificate Design | `certificate.png` |
+| 08 | PowerPoint Cover Slide | `ppt-cover'.png` |
+| 09 | Product Advertisement | `product-advertisement.png` |
+| 10 | Student Weekly Timetable | `weekly-timetable.png` |
+
+**Tools:** Canva, Google Gemini, Visual Studio Code, Git and GitHub.
+
+The `gemini-prompts/` directory contains one Markdown file for each assignment. These files are intended to document the prompts used to develop the design concepts. Add the final prompt text to each file so the prompt documentation is complete.
+
+See [canva assignment/README.md](canva%20assignment/README.md) for the assignment overview.
 
 ---
 
-## 📚 Learning Resources
+## 🧰 Tools & Technologies
 
-The `ai/` directory also contains introductory learning documents:
+- **Language:** Python
+- **Data:** Pandas, NumPy, Matplotlib
+- **Web:** Flask, HTML, CSS, JavaScript
+- **Local AI:** Ollama and locally hosted language models
+- **Creative design:** Canva and Google Gemini
+- **Development:** Visual Studio Code, Git and GitHub
 
-- `LLM_Simple_Explanation_and_Beginner_Examples.docx`
-- `Ollama_Introduction_to_Local_Generative_AI.docx`
+## 📚 Learning Goals
 
-These resources accompany the practical experiments and provide additional introductory material.
+Through these exercises and projects, I am practising:
 
----
+- Writing and understanding Python programs.
+- Working with structured data and visualizations.
+- Building simple web applications.
+- Connecting Python applications to local AI models.
+- Writing prompts for practical Generative AI use cases.
+- Exploring user-interface design and visual communication.
+- Organizing, documenting and version-controlling projects.
 
-## 🔭 Future Exploration
+## 🔭 What's Next
 
-Some directions for extending this learning workspace:
-
-- More structured Python exercises.
-- Additional Pandas and NumPy projects.
-- Interactive data dashboards.
-- More Flask applications and REST API experiments.
-- Exploring different locally hosted LLMs.
-- Building practical AI-powered applications.
-- Experimenting with Retrieval-Augmented Generation (RAG).
+- Add more structured Python and data-analysis exercises.
+- Expand Flask applications and experiment with APIs.
+- Explore additional local language models and prompt patterns.
+- Improve and extend the StoryForge AI application.
+- Complete the Gemini prompt documentation for the Canva assignments.
+- Build more practical projects that combine software development and AI.
 
 ---
 
 ## 👩‍💻 Author
 
 **Varshini V**  
-Computer Science & Engineering Undergraduate
+Computer Science & Engineering Student
 
 - GitHub: [@varshiniv-dev](https://github.com/varshiniv-dev)
 - LinkedIn: [Varshini V](https://www.linkedin.com/in/varshini-v-cs)
-- Portfolio: [varshiniv.dev](https://varshiniv.dev)
+- Portfolio: [Portfolio Website](https://varshiniv-dev.github.io/portfolio/)
 
 ---
 

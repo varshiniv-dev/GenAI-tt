@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090a12">
+    <meta name="description" content="Turn your imagination into unforgettable stories with private, locally running AI.">
+    <title>StoryForge AI — Your imagination, in full bloom</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
+  </head>
+  <body>
+    <div class="page-glow page-glow-one" aria-hidden="true"></div>
+    <div class="page-glow page-glow-two" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <nav class="navigation shell" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="StoryForge AI home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M7 23.5V9.2c0-1 .8-1.8 1.8-1.8h8.5c4.3 0 7.7 2.8 7.7 6.7 0 3.8-3.1 6.2-7.3 6.2H12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M12 16.2h5.1M12 20.3v4.2" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="m22.7 20.9 1.7 3.3 3.6.5-2.6 2.5.6 3.5-3.3-1.7-3.2 1.7.6-3.5-2.6-2.5 3.6-.5 1.6-3.3Z" fill="#f3bd76" transform="translate(-1 -2) scale(.9)"/>
+            </svg>
+          </span>
+          <span>StoryForge<span class="brand-light"> AI</span></span>
+        </a>
+        <div class="nav-links">
+          <a class="nav-link active" href="#home">Home</a>
+          <a class="nav-link" href="#about">About</a>
+        </div>
+        <div class="nav-status" aria-label="System status">
+          <span id="nav-status-dot" class="status-dot is-checking"></span>
+          <span id="nav-status-text">Checking Ollama</span>
+        </div>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero shell">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-star">✳</span> YOUR STORIES, YOUR UNIVERSE</div>
+          <h1>Every great story<br>begins with <span class="gradient-text">an idea.</span></h1>
+          <p class="hero-description">Turn your imagination into unforgettable stories with the power of local AI. Just bring a spark — we’ll help you find the words.</p>
+          <a class="hero-cta" href="#create">Create your story <span aria-hidden="true">↓</span></a>
+          <div class="hero-note"><span class="lock-icon" aria-hidden="true">◇</span> Private by design. Generated on your device.</div>
+        </div>
+        <div class="hero-art" aria-label="An open book glowing with a constellation of ideas">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-star star-one">✦</div>
+          <div class="art-star star-two">✧</div>
+          <div class="art-star star-three">·</div>
+          <div class="art-label art-label-top"><span class="label-pulse"></span> IMAGINATION, MEET INTELLIGENCE</div>
+          <svg class="book-art" viewBox="0 0 520 390" role="img" aria-labelledby="book-title">
+            <title id="book-title">An open storybook beneath a glowing moon</title>
+            <defs>
+              <linearGradient id="moon" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#f8d69c"/>
+                <stop offset="1" stop-color="#b179ed"/>
+              </linearGradient>
+              <linearGradient id="leftPage" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#ece4fa"/>
+                <stop offset="1" stop-color="#b9a2dd"/>
+              </linearGradient>
+              <linearGradient id="rightPage" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#d8c8f2"/>
+                <stop offset="1" stop-color="#8f70c7"/>
+              </linearGradient>
+              <linearGradient id="cover" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#9b67dc"/>
+                <stop offset="1" stop-color="#573b91"/>
+              </linearGradient>
+              <filter id="soft-glow" x="-80%" y="-80%" width="260%" height="260%">
+                <feGaussianBlur stdDeviation="13" result="blur"/>
+                <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+            <circle cx="259" cy="111" r="71" fill="#ab7ce0" opacity=".12" filter="url(#soft-glow)"/>
+            <circle cx="259" cy="111" r="48" fill="url(#moon)" opacity=".94"/>
+            <path d="M286 71c-7 12-9 27-4 42 5 15 16 26 30 31-8 9-21 15-35 15-27 0-48-21-48-48 0-26 20-47 46-48 4 0 8 0 11 1Z" fill="#171424" opacity=".9"/>
+            <path d="M82 249c45-28 91-30 151-5 9 4 18 4 27 0 60-25 106-23 151 5v81c-49-25-99-23-154 2-7 3-14 3-21 0-55-25-105-27-154-2v-81Z" fill="#34254e" opacity=".82"/>
+            <path d="M100 217c49-24 94-22 146 5v119c-52-28-97-30-146-5V217Z" fill="url(#leftPage)" stroke="#d7c6f4" stroke-width="3"/>
+            <path d="M246 222c52-27 97-29 146-5v119c-49-25-94-23-146 5V222Z" fill="url(#rightPage)" stroke="#c9b3eb" stroke-width="3"/>
+            <path d="M246 222v119" stroke="#8466b7" stroke-width="3"/>
+            <path d="M121 240c32-12 64-11 99 4M121 260c31-11 62-10 94 3M121 280c31-11 61-10 92 3M121 300c28-9 56-8 84 2" stroke="#8c75b1" stroke-width="3" stroke-linecap="round" opacity=".62"/>
+            <path d="M269 244c33-13 65-15 99-7M269 264c33-12 65-14 99-6M269 284c32-11 63-12 96-5M269 304c28-9 55-10 82-5" stroke="#765b9c" stroke-width="3" stroke-linecap="round" opacity=".54"/>
+            <path d="M93 340c49-24 98-22 153 3 55-25 104-27 153-3" stroke="#bc98ed" stroke-width="5" stroke-linecap="round" opacity=".72"/>
+            <path d="M226 196 240 180 250 198 263 176 274 198 290 182" stroke="#f5d69f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
+            <circle cx="152" cy="167" r="3" fill="#f6ddb0"/>
+            <circle cx="371" cy="188" r="3" fill="#d0a6ff"/>
+            <circle cx="337" cy="131" r="2" fill="#f6ddb0"/>
+            <path d="m180 114 4 8 9 1-7 6 2 9-8-4-8 4 2-9-7-6 9-1 4-8Z" fill="#f4d296"/>
+          </svg>
+          <div class="art-caption"><span class="caption-line"></span> A LITTLE MAGIC, A LOT OF YOU</div>
+        </div>
+      </section>
+
+      <section id="create" class="creator-section shell">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-star">✳</span> THE STORY STARTS HERE</div>
+            <h2>Dream it. <span class="gradient-text">Forge it.</span></h2>
+            <p>Give us a few details. Your imagination does the rest.</p>
+          </div>
+          <div class="step-indicator"><span class="step-number">01</span><span class="step-divider"></span><span>MAKE SOMETHING MAGICAL</span></div>
+        </div>
+
+        <div class="workspace-grid">
+          <section class="form-card glass-card" aria-labelledby="form-title">
+            <div class="card-heading">
+              <div class="card-icon" aria-hidden="true">✧</div>
+              <div>
+                <h3 id="form-title">Set the scene</h3>
+                <p>Every detail adds a little more wonder.</p>
+              </div>
+            </div>
+            <form id="story-form">
+              <label class="field-label" for="character">WHO'S AT THE HEART OF IT?</label>
+              <div class="input-wrap">
+                <span class="input-symbol" aria-hidden="true">◉</span>
+                <input id="character" name="character" type="text" maxlength="160" placeholder="e.g. A mysterious detective" autocomplete="off" required>
+              </div>
+
+              <label class="field-label" for="location">WHERE DOES IT TAKE PLACE?</label>
+              <div class="input-wrap">
+                <span class="input-symbol" aria-hidden="true">⌖</span>
+                <input id="location" name="location" type="text" maxlength="160" placeholder="e.g. A forgotten city" autocomplete="off" required>
+              </div>
+
+              <label class="field-label" for="theme">WHAT'S THE FEELING?</label>
+              <div class="input-wrap">
+                <span class="input-symbol" aria-hidden="true">✳</span>
+                <input id="theme" name="theme" type="text" maxlength="160" placeholder="e.g. Mystery, adventure, fantasy, romance" autocomplete="off" required>
+              </div>
+
+              <label class="field-label" for="model">CHOOSE YOUR STORYTELLER</label>
+              <div class="input-wrap select-wrap">
+                <span class="input-symbol model-symbol" aria-hidden="true">✦</span>
+                <select id="model" name="model" aria-describedby="model-help">
+                  <option value="">Checking installed models…</option>
+                </select>
+                <span class="select-chevron" aria-hidden="true">⌄</span>
+              </div>
+              <p id="model-help" class="field-hint">Your models are detected from your local Ollama installation.</p>
+
+              <button id="generate-button" class="generate-button" type="submit" disabled>
+                <span class="button-spark" aria-hidden="true">✧</span>
+                <span class="button-label">Generate my story</span>
+                <span class="button-arrow" aria-hidden="true">↗</span>
+              </button>
+              <p class="privacy-note"><span aria-hidden="true">◇</span> Your prompts stay on your device.</p>
+            </form>
+          </section>
+
+          <section class="story-panel" aria-live="polite" aria-labelledby="story-panel-title">
+            <div id="empty-state" class="empty-state glass-card">
+              <div class="empty-art" aria-hidden="true">
+                <span class="empty-ring ring-a"></span>
+                <span class="empty-ring ring-b"></span>
+                <span class="empty-book">▱</span>
+                <span class="empty-spark spark-a">✦</span>
+                <span class="empty-spark spark-b">✧</span>
+                <span class="empty-spark spark-c">·</span>
+              </div>
+              <div class="empty-eyebrow">YOUR NEXT FAVORITE STORY</div>
+              <h3 id="story-panel-title">A blank page<br>full of possibility.</h3>
+              <p>Your story will appear here, made just for you.</p>
+              <div class="empty-footer"><span></span> READY WHEN YOU ARE <span></span></div>
+            </div>
+
+            <div id="loading-state" class="loading-state glass-card" hidden>
+              <div class="loader-orbit" aria-hidden="true"><span></span><i></i><b></b></div>
+              <div class="loading-eyebrow">THE INK IS STILL WET</div>
+              <h3>Weaving your story<span class="loading-dots">...</span></h3>
+              <p id="loading-message">Gathering a little magic for your world.</p>
+              <div class="loading-progress"><span></span></div>
+              <p class="loading-footnote">Longer stories can take a little while on your local model.</p>
+            </div>
+
+            <article id="story-result" class="story-result glass-card" hidden>
+              <div class="story-topline">
+                <span class="story-kicker"><span class="story-kicker-icon">✦</span> FRESH FROM THE FORGE</span>
+                <span id="story-model" class="model-badge"></span>
+              </div>
+              <h3 id="story-title">Your Story</h3>
+              <div id="story-body" class="story-body"></div>
+              <div class="story-divider"></div>
+              <div class="story-actions">
+                <div class="story-made-note"><span class="tiny-spark">✳</span> A story made just for you</div>
+                <div class="action-buttons">
+                  <button id="copy-button" class="icon-button" type="button" aria-label="Copy story" title="Copy story">
+                    <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="6" width="9" height="11" rx="1.5"/><path d="M12.5 6V4.5A1.5 1.5 0 0 0 11 3H5.5A1.5 1.5 0 0 0 4 4.5v8A1.5 1.5 0 0 0 5.5 14H7"/></svg>
+                  </button>
+                  <button id="download-button" class="icon-button" type="button" aria-label="Download story as text" title="Download story">
+                    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0 3.5-3.5M10 12 6.5 8.5M4 13v2.5A1.5 1.5 0 0 0 5.5 17h9a1.5 1.5 0 0 0 1.5-1.5V13"/></svg>
+                  </button>
+                  <button id="regenerate-button" class="regenerate-button" type="button"><span aria-hidden="true">↻</span> Try another</button>
+                </div>
+              </div>
+              <p id="copy-feedback" class="copy-feedback" role="status"></p>
+            </article>
+          </section>
+        </div>
+      </section>
+
+      <section id="about" class="status-section shell">
+        <div class="status-card glass-card">
+          <div class="status-heading">
+            <div class="status-heading-icon">⌘</div>
+            <div><h3>Your local story studio</h3><p>All the imagination. None of the cloud.</p></div>
+          </div>
+          <div class="status-stats">
+            <div class="status-stat">
+              <span class="stat-label">OLLAMA SERVER</span>
+              <span class="stat-value"><span id="server-dot" class="status-dot is-checking"></span><span id="server-status">Checking…</span></span>
+            </div>
+            <div class="stat-separator"></div>
+            <div class="status-stat">
+              <span class="stat-label">INSTALLED MODELS</span>
+              <span id="model-count" class="stat-value">— models</span>
+            </div>
+            <div class="stat-separator"></div>
+            <div class="status-stat">
+              <span class="stat-label">SELECTED STORYTELLER</span>
+              <span id="selected-model" class="stat-value">Waiting for Ollama</span>
+            </div>
+          </div>
+          <p id="system-message" class="system-message" role="status" hidden></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer shell">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">✧</span><span>StoryForge<span class="brand-light"> AI</span></span></a>
+      <p>Made for the stories only you can imagine.</p>
+      <span class="footer-local"><span class="status-dot is-connected"></span> LOCAL &amp; PRIVATE</span>
+    </footer>
+  </body>
+</html>
